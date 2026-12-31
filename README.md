@@ -4,14 +4,15 @@
   <em>I build web apps and like adding AI to them.</em>
 </h3><p align="center">
   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="100%" />
-</p><h2 align="center">📌 About Me</h2>- 🎓 I'm a student who learns mostly by building things.
-- 🌐 I make websites and web apps, both frontend and backend.
-- 💻 I mostly work with JavaScript, React and Node.js.
-- 🎨 I care about pages being clean and easy to use.
-- 🧠 I'm trying out ways to use AI inside real projects.
-- 🚀 Right now I'm working on getting better with each new project.
-- 🛠️ I like fixing bugs and figuring out why something broke.
-<h2 align="center">🎯 What I Do</h2><table>
+</p><h2 align="center">📌 About Me</h2><ul>
+  <li>🎓 I'm a student who learns mostly by building things.</li>
+  <li>🌐 I make websites and web apps, across frontend and backend.</li>
+  <li>💻 I mostly work with JavaScript, React and Node.js.</li>
+  <li>🎨 I care about clean, easy-to-use interfaces.</li>
+  <li>🧠 I'm exploring ways to integrate AI into practical applications.</li>
+  <li>🚀 I'm continuously improving by building and experimenting with projects.</li>
+  <li>🛠️ I enjoy debugging and understanding how things work.</li>
+</ul><h2 align="center">🎯 What I Do</h2><table>
   <tr>
     <td width="33%" align="center">
       <h3>💻</h3>
@@ -87,13 +88,37 @@
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/GitHub-PRO-8957E5?style=flat-square&logo=github&logoColor=white" alt="GitHub PRO" />
 </p><h2 align="center">🚀 Featured Projects</h2><!-- PROJECTS:START -->
-<div align="center">🚀 Project	📖 Description
-Nexora AI	A Retrieval-Augmented Generation (RAG) knowledge assistant that lets users upload documents and ask questions grounded in their content. Includes document processing, BM25 keyword search, semantic vector search, hybrid retrieval, source-aware answers, and retrieval evaluation.
-CustomerIQ – Customer Churn Prediction	A full-stack machine learning application that predicts customer churn risk using XGBoost and explains predictions with SHAP. Features a FastAPI backend, interactive analytics dashboard, customer risk segmentation, individual prediction explanations, and CSV report export.
-Flight Delay Prediction	A Flask-based machine learning web application that estimates flight departure delays using operational, weather, and historical features. Built with Python, scikit-learn, and Linear Regression.
-GitHub Activity Analysis Agent	A Python application that uses GitHub's REST API and CrewAI agents to analyze new commits, changed files, and issue or pull-request discussions, then generates Markdown activity reports.
-Customer Support Ticket Classification with LoRA	An ongoing parameter-efficient fine-tuning project exploring LoRA for classifying customer support tickets into six categories. Includes dataset preparation, split validation, and a planned model training and evaluation workflow.
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/aiwithalain0/nexora-rag">Nexora AI</a></h3>
+      <p>A RAG knowledge assistant for uploading documents and asking questions grounded in their content. Includes BM25 keyword search, semantic vector search, hybrid retrieval, source-aware answers, and retrieval evaluation.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/aiwithalain0/customer-churn-model">CustomerIQ – Customer Churn Prediction</a></h3>
+      <p>A full-stack machine learning application that predicts customer churn risk using XGBoost and explains predictions with SHAP. Features a FastAPI backend, analytics dashboard, customer risk segmentation, and CSV report export.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/aiwithalain0/Flight-Delay-ML-Model">Flight Delay Prediction</a></h3>
+      <p>A Flask-based machine learning web application that estimates flight departure delays using operational, weather, and historical features. Built with Python, scikit-learn, and Linear Regression.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/aiwithalain0/github-activity-agent">GitHub Activity Analysis Agent</a></h3>
+      <p>A Python application using GitHub's REST API and CrewAI agents to analyze commits, changed files, and issue or pull-request discussions, then generate Markdown activity reports.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/aiwithalain0/support-ticket-lora">Customer Support Ticket Classification with LoRA</a></h3>
+      <p>An ongoing parameter-efficient fine-tuning project exploring LoRA to classify support tickets into six categories. Includes dataset preparation and split validation, with model training and evaluation planned.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3> </h3>
+    </td>
+  </tr>
+</table>
 <!-- PROJECTS:END --><h2 align="center">🛠️ Languages & Tools</h2><div align="center"><h3 align="center">💻 Programming Languages</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
